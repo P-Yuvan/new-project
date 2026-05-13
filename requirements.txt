@@ -1,0 +1,6 @@
+# Smart Traffic Management System — Dependencies
+# Install with:  pip install -r requirements.txt
+
+ultralytics>=8.0.0      # YOLOv8 (auto-downloads yolov8n.pt on first run)
+opencv-python>=4.8.0    # Video capture + drawing
+numpy>=1.24.0           # Array operations (used by YOLO & OpenCV)
